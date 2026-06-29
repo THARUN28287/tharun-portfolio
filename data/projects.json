@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Food Delivery Platform",
+    "description": "Online food ordering system with restaurant management and real-time order tracking.",
+    "technology": "HTML, CSS, JavaScript",
+    "image": "images/projects/project1.jpg",
+    "github": "https://github.com/yourusername/project1",
+    "live": "https://yourproject.com"
+  },
+  {
+    "title": "Portfolio Website",
+    "description": "Personal portfolio with editable projects, certificates, gallery, and SEO optimization.",
+    "technology": "HTML, CSS, JavaScript",
+    "image": "images/projects/project2.jpg",
+    "github": "https://github.com/yourusername/portfolio",
+    "live": "https://tharuntn.in"
+  }
+]

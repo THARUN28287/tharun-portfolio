@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Python Programming",
+    "organization": "Coursera",
+    "image": "images/certificates/python.jpg"
+  },
+  {
+    "title": "Java Programming",
+    "organization": "Udemy",
+    "image": "images/certificates/java.jpg"
+  }
+]
